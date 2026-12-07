@@ -1,0 +1,8 @@
+{
+  "name": "sportarena",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Онлайн-платформа для управления магазином спортивной одежды",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  ...
+}
